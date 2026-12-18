@@ -1,0 +1,25 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables & Secrets
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local Data, Vector Stores & Generated Reports
+reports/*
+!reports/.gitkeep
+research_data/*
+!research_data/.gitkeep
+*.db
+*.sqlite3
+
+# IDE Settings
+.vscode/
+.idea/
